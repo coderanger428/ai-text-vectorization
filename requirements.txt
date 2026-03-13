@@ -1,0 +1,6 @@
+scikit-learn
+gensim
+sentence-transformers
+pandas
+matplotlib
+streamlit
